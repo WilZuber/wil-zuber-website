@@ -25,8 +25,8 @@ export default function Home() {
         </div>
 
         <div className="flex-col gap-1.5 flex max-w-3xl bg-nlpgrey p-9 px-16 w-3xl min-w-100">
-          <h1 id='person-first' className='text-xl font-bold mt-4'><NavLink to="/" end className="hover:text-nlpdim">How to contact me:</NavLink></h1>
-          <p className='text-md'>Reach out at my @wwu.edu email.</p>
+          <h1 id='person-first' className='text-xl font-bold mt-4'><NavLink to="/" end className="hover:text-nlpdim">How to Contact Me</NavLink></h1>
+          <p className='text-md'>If you know my email already then you can contact me! Putting emails onto the internet lets web crawlers spam me.</p>
         </div>
         <div className="min-w-72"></div>
       </div>
