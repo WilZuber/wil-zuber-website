@@ -42,7 +42,7 @@ export default function StoryPage() {
 
               <div className="mt-6 flex flex-col gap-4">
                 {story.body.map((paragraph, i) => (
-                  <p key={i} className="text-base sm:text-lg leading-relaxed">
+                  <p key={i} className="text-base sm:text-lg leading-relaxed whitespace-pre-line">
                     {paragraph}
                   </p>
                 ))}
