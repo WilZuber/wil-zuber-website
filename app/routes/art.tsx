@@ -44,7 +44,7 @@ const artworks: Artwork[] = [
     id: "melabelle",
     src: melabelle,
     title: "Melabelle",
-    description: "A character from my writing and the song of the same name.",
+    description: "A character from my writing.",
   },
   {
     id: "jester",
@@ -85,8 +85,8 @@ const artworks: Artwork[] = [
   {
     id: "slowpoke",
     src: slowpoke,
-    title: "Slowpoke",
-    description: "Fan art.",
+    title: "The Slona Pisa",
+    description: "What the Mona Lisa would be in the world of Pokemon.",
   },
 ];
 
