@@ -17,7 +17,8 @@ type Section = {
   to: string;
   label: string;
   description: string;
-  image: string;
+  // On-theme solid colour used for the card's header tile (palette periwinkles).
+  color: string;
 };
 
 const sections: Section[] = [
@@ -25,31 +26,31 @@ const sections: Section[] = [
     to: "/art",
     label: "Art",
     description: "A gallery of drawings and paintings.",
-    image: "https://picsum.photos/seed/home-art/480/320",
+    color: "#ff91a9",
   },
   {
     to: "/writing",
     label: "Writing",
     description: "Short stories and other writing.",
-    image: "https://picsum.photos/seed/home-writing/480/320",
+    color: "#ffeeb8",
   },
   {
     to: "/music",
     label: "Music",
     description: "Tracks and demos, with links to SoundCloud.",
-    image: "https://picsum.photos/seed/home-music/480/320",
+    color: "#a9d29c",
   },
   {
     to: "/games",
     label: "Games",
     description: "Games I've made and tinkered with.",
-    image: "https://picsum.photos/seed/home-games/480/320",
+    color: "#8ebcf0",
   },
   {
     to: "/articles",
     label: "Publications",
     description: "Peer-reviewed research and conference papers.",
-    image: "https://picsum.photos/seed/home-articles/480/320",
+    color: "#cb97e0",
   },
 ];
 
@@ -78,14 +79,16 @@ export default function Home() {
                   end
                   className="group flex flex-col overflow-hidden rounded bg-nlpdarkgrey transition-transform duration-200 hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-nlppurple"
                 >
-                  <img
-                    src={section.image}
-                    alt={section.label}
-                    loading="lazy"
-                    className="aspect-[3/2] w-full object-cover"
+                  <div
+                    aria-hidden="true"
+                    className="aspect-[3/2] w-full"
+                    style={{ backgroundColor: section.color }}
                   />
                   <div className="flex flex-col gap-1.5 p-5">
-                    <h3 className="text-xl sm:text-2xl font-bold text-nlppurple group-hover:text-nlplight">
+                    <h3
+                      className="text-xl sm:text-2xl font-bold"
+                      style={{ color: section.color }}
+                    >
                       {section.label}
                     </h3>
                     <p className="text-base sm:text-lg">{section.description}</p>
