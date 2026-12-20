@@ -28,7 +28,7 @@ export default function Home() {
               alt=""
             ></img>
           </div>
-          <div className="flex-col gap-1.5 flex w-full max-w-116 bg-grey p-6 md:p-9 md:w-3xl md:min-w-100">
+          <div className="flex flex-col gap-1.5 w-full max-w-116 bg-grey px-6 py-8 sm:px-12 sm:py-10 md:w-3xl">
             <h1 id='person-first' className='text-xl font-bold mt-4'>
               <NavLink to="/" end className="hover:text-nlpdim">Wil Zuber</NavLink>
             </h1>

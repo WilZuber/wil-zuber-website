@@ -7,6 +7,7 @@ const workLinks = [
   { to: "/art", label: "Art" },
   { to: "/writing", label: "Writing" },
   { to: "/music", label: "Music" },
+  { to: "/games", label: "Games" },
 ];
 
 export default function Navbar(props: { title: string }) {

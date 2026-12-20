@@ -18,17 +18,16 @@ export default function Home() {
       <Navbar title="Articles"></Navbar>
 
 
-      <div className="flex flex-row gap-5 bg-nlpgrey justify-center h-screen">
-        
-        <div className="min-w-72 mt-8">
-          
-        </div>
+      <div className="flex flex-row gap-5 bg-nlpgrey justify-center min-h-screen">
 
-        <div className="flex-col gap-1.5 flex max-w-3xl bg-nlpgrey p-9 px-16 w-3xl min-w-100">
+        <div className="hidden md:block min-w-72 mt-8"></div>
+
+        <div className="flex flex-col gap-1.5 w-full max-w-3xl bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
           <h1 id='person-first' className='text-xl font-bold mt-4'>Peer-Reviewed Journal and Conference Papers</h1>
           <p> Adrian Heffelman*, Wilson Zuber*, Mitrasree Deb, Aishwarya Manjunath, Hanze Aggabao, Hamza Magsi, Maya Galley, Mirza Tairin, Moushumi Sharmin. The Good, the Bad, and the Potential of AI-based Systems in Computing Education. IEEE COMPSAC 2025</p>
         </div>
-        <div className="min-w-72"></div>
+
+        <div className="hidden md:block min-w-72"></div>
       </div>
 
     </div>

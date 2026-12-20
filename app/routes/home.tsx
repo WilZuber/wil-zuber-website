@@ -13,24 +13,21 @@ export function meta({}: Route.MetaArgs) {
 export default function Home() {
   return [
     <div className="flex flex-col">
-    
-    
-          <Navbar title="Contact Us"></Navbar>
-    
-    
-          <div className="flex flex-row gap-5 bg-nlpgrey justify-center h-screen">
-            
-            <div className="min-w-72 mt-8">
-              
-            </div>
-    
-            <div className="flex-col gap-1.5 flex max-w-3xl bg-nlpgrey p-9 px-16 w-3xl min-w-100">
-              <h1 id='person-first' className='text-xl font-bold mt-4'><NavLink to="/" end className="hover:text-nlpdim">Welcome!</NavLink></h1>
-              <p className='text-md'>This is my website. Click around and have fun. :)</p>
-            </div>
-            <div className="min-w-72"></div>
-          </div>
-    
+
+      <Navbar title="Contact Us"></Navbar>
+
+      <div className="flex flex-row gap-5 bg-nlpgrey justify-center min-h-screen">
+
+        <div className="hidden md:block min-w-72 mt-8"></div>
+
+        <div className="flex flex-col gap-1.5 w-full max-w-3xl bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
+          <h1 id='person-first' className='text-xl font-bold mt-4'><NavLink to="/" end className="hover:text-nlpdim">Welcome!</NavLink></h1>
+          <p className='text-md'>This is my website. Click around and have fun. :)</p>
         </div>
+
+        <div className="hidden md:block min-w-72"></div>
+      </div>
+
+    </div>
   ];
 }
