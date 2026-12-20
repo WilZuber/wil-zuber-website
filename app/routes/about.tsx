@@ -33,7 +33,7 @@ export default function Home() {
               <NavLink to="/" end className="hover:text-nlpdim">Wil Zuber</NavLink>
             </h1>
             <p className='text-base sm:text-lg'>Web author</p>
-            <p className='text-base sm:text-lg'>Hobbyist Artist, Writer, and Musician. I love sci-fi and all things horror.</p>
+            <p className='text-base sm:text-lg'>Hobbyist Artist, Writer, and Musician. Full-time wizard. I love sci-fi and all things horror.</p>
           </div>
         </div>
 

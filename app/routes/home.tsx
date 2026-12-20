@@ -8,7 +8,7 @@ export function meta({}: Route.MetaArgs) {
     {
       name: "description",
       content:
-        "The personal site of Wil Zuber — hobbyist artist, writer, and musician.",
+        "The personal site of Wil Zuber, hobbyist artist, writer, and musician.",
     },
   ];
 }
@@ -84,7 +84,7 @@ export default function Home() {
           <section className="mt-4 flex flex-col items-center gap-4 text-center sm:mt-10">
             <h1 className="text-3xl sm:text-5xl font-bold">Wil Zuber</h1>
             <p className="max-w-2xl text-lg sm:text-xl text-nlpdim">
-              Hobbyist artist, writer, and musician. I love sci-fi and all
+              Hobbyist artist, writer, and musician. Full-time wizard. I love sci-fi and all
               things horror.
             </p>
           </section>
