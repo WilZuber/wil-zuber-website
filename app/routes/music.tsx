@@ -1,5 +1,6 @@
 import type { Route } from "./+types/music";
 import Navbar from "../components/navbar";
+import { rainbow } from "../rainbow";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -66,12 +67,14 @@ export default function Music() {
           </p>
 
           <ul className="mt-6 flex flex-col gap-6">
-            {tracks.map((track) => (
+            {tracks.map((track, i) => (
               <li
                 key={track.trackId}
                 className="flex flex-col gap-3 rounded bg-nlpdarkgrey p-5"
               >
-                <h2 className="text-xl sm:text-2xl font-bold">{track.title}</h2>
+                <h2 className={`text-xl sm:text-2xl font-bold ${rainbow(i)}`}>
+                  {track.title}
+                </h2>
                 {track.description && (
                   <p className="text-base sm:text-lg">{track.description}</p>
                 )}

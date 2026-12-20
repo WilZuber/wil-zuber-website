@@ -6,18 +6,34 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 
-  --color-lightperiwinkle: #a5b4fc;
-  --color-blueblack: #1e1b4b;
-  --color-periwinkle: #818cf8;
-  --color-darkperiwinkle: #4338ca;
-  --color-greyperiwinkle: #f1f4f8ff;
-  --color-blackperiwinkle: #312e81;
-  --color-nlpgrey: #393744ff;
-  --color-nlppurple: #8e86beff;
-  --color-nlplight: #eeeeee;
-  --color-nlppurpledim: #555072ff;
-  --color-nlpdim: #7d7a92;
-  --color-nlpdarkgrey: #2C2B36;
+  /* Core palette */
+  --color-bg: #393744;
+  --color-bg2: #2c2b36;
+  --color-bg3: #1f1f28;
+  --color-fg: #c1bce6;
+  --color-fgdim: #928db1;
+  --color-accent: #a59bda;
+  --color-white: #e1dcf5;
+  --color-black: #686881;
+
+  /* Rainbow accents */
+  --color-red: #ff91a9;
+  --color-orange: #eab7a6;
+  --color-yellow: #ffeeb8;
+  --color-green: #a9d29c;
+  --color-cyan: #90d4d0;
+  --color-blue: #8ebcf0;
+  --color-magenta: #cb97e0;
+  --color-pink: #f3b2da;
+
+  /* Legacy token names, repointed at the new palette so existing
+     class names keep working. */
+  --color-nlpgrey: #393744;
+  --color-nlpdarkgrey: #2c2b36;
+  --color-nlplight: #c1bce6;
+  --color-nlppurple: #a59bda;
+  --color-nlpdim: #928db1;
+  --color-nlppurpledim: #686881;
 }
 
 html,

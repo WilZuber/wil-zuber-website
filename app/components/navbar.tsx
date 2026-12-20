@@ -3,11 +3,12 @@ import { NavLink } from "react-router";
 import { useState, useRef, useEffect } from "react";
 
 const workLinks = [
-  { to: "/art", label: "Art" },
-  { to: "/writing", label: "Writing" },
-  { to: "/music", label: "Music" },
-  { to: "/games", label: "Games" },
-  { to: "/articles", label: "Publications" },
+  { to: "/art", label: "Art", color: "text-red" },
+  { to: "/writing", label: "Writing", color: "text-yellow" },
+  { to: "/music", label: "Music", color: "text-green" },
+  { to: "/games", label: "Games", color: "text-blue" },
+  { to: "/bits-and-bobs", label: "Bits & Bobs", color: "text-cyan" },
+  { to: "/articles", label: "Publications", color: "text-magenta" },
 ];
 
 export default function Navbar(props: { title: string }) {
@@ -60,7 +61,7 @@ export default function Navbar(props: { title: string }) {
                     to={link.to}
                     end
                     onClick={() => setOpen(false)}
-                    className="block px-4 py-2 hover:text-white"
+                    className={`block px-4 py-2 hover:text-white ${link.color}`}
                   >
                     {link.label}
                   </NavLink>

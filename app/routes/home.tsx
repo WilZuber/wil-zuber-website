@@ -47,6 +47,12 @@ const sections: Section[] = [
     color: "#8ebcf0",
   },
   {
+    to: "/bits-and-bobs",
+    label: "Bits & Bobs",
+    description: "Odds and ends — templates, videos, and more.",
+    color: "#90d4d0",
+  },
+  {
     to: "/articles",
     label: "Publications",
     description: "Peer-reviewed research and conference papers.",

@@ -10,5 +10,6 @@ export default [
     route("writing/abyss", "routes/book.tsx"),
     route("writing/:storyId", "routes/writing.$storyId.tsx"),
     route("music", "routes/music.tsx"),
-    route("games", "routes/games.tsx")
+    route("games", "routes/games.tsx"),
+    route("bits-and-bobs", "routes/bits.tsx")
 ] satisfies RouteConfig;

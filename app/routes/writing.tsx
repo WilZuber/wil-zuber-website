@@ -3,6 +3,7 @@ import { NavLink } from "react-router";
 import Navbar from "../components/navbar";
 import { stories } from "../data/stories";
 import { book } from "../data/book";
+import { rainbow } from "../rainbow";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -38,7 +39,7 @@ export default function Writing() {
             Short stories &amp; poems
           </h2>
           <ul className="mt-4 flex flex-col gap-6">
-            {stories.map((story) => (
+            {stories.map((story, i) => (
               <li
                 key={story.id}
                 className="flex flex-col gap-4 rounded bg-nlpdarkgrey p-5 sm:flex-row"
@@ -52,7 +53,9 @@ export default function Writing() {
                   />
                 )}
                 <div className="flex flex-col gap-1.5">
-                  <h2 className="text-xl sm:text-2xl font-bold">{story.title}</h2>
+                  <h2 className={`text-xl sm:text-2xl font-bold ${rainbow(i)}`}>
+                    {story.title}
+                  </h2>
                   <p className="text-base sm:text-lg">{story.description}</p>
                   <NavLink
                     to={`/writing/${story.id}`}
