@@ -2,6 +2,7 @@ import type { Route } from "./+types/writing";
 import { NavLink } from "react-router";
 import Navbar from "../components/navbar";
 import { stories } from "../data/stories";
+import { book } from "../data/book";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -19,7 +20,24 @@ export default function Writing() {
         <div className="mx-auto max-w-3xl">
           <h1 className="text-2xl sm:text-3xl font-bold mt-4">Writing</h1>
 
-          <ul className="mt-6 flex flex-col gap-6">
+          <h2 className="mt-8 text-xl sm:text-2xl font-bold text-nlpdim">Novel</h2>
+          <NavLink
+            to={`/writing/${book.id}`}
+            className="group mt-4 flex flex-col gap-1.5 rounded bg-nlpdarkgrey p-5 focus:outline-none focus:ring-2 focus:ring-nlppurple"
+          >
+            <h3 className="text-xl sm:text-2xl font-bold text-nlppurple group-hover:text-nlplight">
+              {book.title}
+            </h3>
+            <p className="text-base sm:text-lg">{book.note}</p>
+            <span className="mt-1 w-fit text-base sm:text-lg text-nlppurple group-hover:text-nlplight">
+              Read more →
+            </span>
+          </NavLink>
+
+          <h2 className="mt-10 text-xl sm:text-2xl font-bold text-nlpdim">
+            Short stories &amp; poems
+          </h2>
+          <ul className="mt-4 flex flex-col gap-6">
             {stories.map((story) => (
               <li
                 key={story.id}

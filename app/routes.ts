@@ -7,6 +7,7 @@ export default [
     route("about", "routes/about.tsx"),
     route("art", "routes/art.tsx"),
     route("writing", "routes/writing.tsx"),
+    route("writing/abyss", "routes/book.tsx"),
     route("writing/:storyId", "routes/writing.$storyId.tsx"),
     route("music", "routes/music.tsx"),
     route("games", "routes/games.tsx")
