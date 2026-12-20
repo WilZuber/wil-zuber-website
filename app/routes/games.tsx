@@ -14,22 +14,22 @@ type Game = {
   title: string;
   description: string;
   image?: string;
+  links?: { label: string; href: string }[];
 };
 
-// Placeholder games. Swap these for real entries later.
 const games: Game[] = [
   {
-    id: "game-1",
-    title: "Placeholder Game One",
+    id: "mage-machine",
+    title: "Mage Machine",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-    image: "https://picsum.photos/seed/game-one/480/320",
-  },
-  {
-    id: "game-2",
-    title: "Placeholder Game Two",
-    description:
-      "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "A collaborative project made for a Game Design class I took.",
+    links: [
+      { label: "View on GitHub →", href: "https://github.com/WilZuber/magemachine" },
+      {
+        label: "Read the game document →",
+        href: "https://docs.google.com/document/d/1_M96WGna3HkzwiiR7KRnI8hczzscEmqSK2O7vBkiG8U/edit?usp=sharing",
+      },
+    ],
   },
 ];
 
@@ -61,6 +61,21 @@ export default function Games() {
                     {game.title}
                   </h2>
                   <p className="text-base sm:text-lg">{game.description}</p>
+                  {game.links && (
+                    <div className="mt-1 flex flex-col gap-1 sm:flex-row sm:gap-5">
+                      {game.links.map((link) => (
+                        <a
+                          key={link.href}
+                          href={link.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="w-fit text-base sm:text-lg text-nlppurple hover:text-nlplight"
+                        >
+                          {link.label}
+                        </a>
+                      ))}
+                    </div>
+                  )}
                 </div>
               </li>
             ))}

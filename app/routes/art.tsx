@@ -10,6 +10,8 @@ import funk from "../data/funk.png";
 import goo from "../data/goo.png";
 import bobross from "../data/bobrossmspaint.png";
 import slowpoke from "../data/slona_pisa.png";
+import jester from "../data/jester.png";
+import smilingperson from "../data/smilingperson.png";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -43,6 +45,18 @@ const artworks: Artwork[] = [
     src: melabelle,
     title: "Melabelle",
     description: "A character from my writing and the song of the same name.",
+  },
+  {
+    id: "jester",
+    src: jester,
+    title: "Jester",
+    description: "A harlequin character.",
+  },
+  {
+    id: "smiling-person",
+    src: smilingperson,
+    title: "Smiling Person",
+    description: "A character with a two-toned face.",
   },
   {
     id: "aurora",
