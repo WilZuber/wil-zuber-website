@@ -26,37 +26,37 @@ const sections: Section[] = [
     to: "/art",
     label: "Art",
     description: "A gallery of drawings and paintings.",
-    color: "#ff91a9",
+    color: "var(--color-red)",
   },
   {
     to: "/writing",
     label: "Writing",
     description: "Short stories and other writing.",
-    color: "#ffeeb8",
+    color: "var(--color-yellow)",
   },
   {
     to: "/music",
     label: "Music",
     description: "Tracks and demos, with links to SoundCloud.",
-    color: "#a9d29c",
+    color: "var(--color-green)",
   },
   {
     to: "/games",
     label: "Games",
     description: "Games I've made and tinkered with.",
-    color: "#8ebcf0",
+    color: "var(--color-blue)",
   },
   {
     to: "/bits-and-bobs",
     label: "Bits & Bobs",
     description: "Templates, videos, and more.",
-    color: "#90d4d0",
+    color: "var(--color-cyan)",
   },
   {
     to: "/articles",
     label: "Publications",
     description: "Peer-reviewed research and conference papers.",
-    color: "#cb97e0",
+    color: "var(--color-magenta)",
   },
 ];
 

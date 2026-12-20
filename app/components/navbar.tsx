@@ -1,6 +1,7 @@
 import { NavLink } from "react-router";
 
 import { useState, useRef, useEffect } from "react";
+import ThemeToggle from "./ThemeToggle";
 
 const workLinks = [
   { to: "/art", label: "Art", color: "text-red" },
@@ -47,7 +48,7 @@ export default function Navbar(props: { title: string }) {
               onClick={() => setOpen((o) => !o)}
               aria-haspopup="true"
               aria-expanded={open}
-              className="hover:text-white flex items-center gap-1"
+              className="hover:text-nlplight flex items-center gap-1"
             >
               My Work
               <span className={`text-sm transition-transform ${open ? "rotate-180" : ""}`}>▾</span>
@@ -61,7 +62,7 @@ export default function Navbar(props: { title: string }) {
                     to={link.to}
                     end
                     onClick={() => setOpen(false)}
-                    className={`block px-4 py-2 hover:text-white ${link.color}`}
+                    className={`block px-4 py-2 hover:text-nlplight ${link.color}`}
                   >
                     {link.label}
                   </NavLink>
@@ -70,8 +71,9 @@ export default function Navbar(props: { title: string }) {
             )}
           </div>
 
-          <NavLink to="/contact" end className="hover:text-white">Contact</NavLink>
-          <NavLink to="/about" end className="hover:text-white">About Me</NavLink>
+          <NavLink to="/contact" end className="hover:text-nlplight">Contact</NavLink>
+          <NavLink to="/about" end className="hover:text-nlplight">About Me</NavLink>
+          <ThemeToggle />
         </div>
       </nav>
     </header>

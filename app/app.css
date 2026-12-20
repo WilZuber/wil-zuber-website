@@ -13,8 +13,6 @@
   --color-fg: #c1bce6;
   --color-fgdim: #928db1;
   --color-accent: #a59bda;
-  --color-white: #e1dcf5;
-  --color-black: #686881;
 
   /* Rainbow accents */
   --color-red: #ff91a9;
@@ -36,13 +34,35 @@
   --color-nlppurpledim: #686881;
 }
 
+/* Light mode: the "Whiteboard" palette. Overriding the CSS variables
+   cascades to every utility; the rainbow accents carry over unchanged. */
+html.light {
+  color-scheme: light;
+
+  --color-bg: #f9f7ff;
+  --color-bg2: #ede6ff;
+  --color-bg3: #e1d7fd;
+  --color-fg: #7b76ad;
+  --color-fgdim: #8881af;
+  --color-accent: #9f95db;
+
+  /* Pale yellow washes out on the light surfaces; use orange instead.
+     Dark mode keeps the original yellow. */
+  --color-yellow: #eab7a6;
+
+  /* Legacy token names used across the app. */
+  --color-nlpgrey: #f9f7ff;
+  --color-nlpdarkgrey: #ede6ff;
+  --color-nlplight: #7b76ad;
+  --color-nlppurple: #9f95db;
+  --color-nlpdim: #8881af;
+  --color-nlppurpledim: #8881af;
+}
+
 html,
 body {
   @apply bg-nlpgrey;
   @apply text-nlplight;
   scroll-behavior: smooth;
-
-  @media (prefers-color-scheme: dark) {
-    color-scheme: dark;
-  }
+  color-scheme: dark;
 }
