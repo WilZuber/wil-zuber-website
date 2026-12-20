@@ -55,7 +55,7 @@ export default function Navbar(props: { title: string }) {
             </button>
 
             {open && (
-              <div className="absolute right-0 top-full mt-2 min-w-40 rounded bg-nlpdarkgrey py-1 shadow-lg">
+              <div className="absolute left-0 top-full mt-2 min-w-40 rounded bg-nlpdarkgrey py-1 shadow-lg">
                 {workLinks.map((link) => (
                   <NavLink
                     key={link.to}
