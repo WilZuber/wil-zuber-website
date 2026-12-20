@@ -49,7 +49,7 @@ const sections: Section[] = [
   {
     to: "/bits-and-bobs",
     label: "Bits & Bobs",
-    description: "Odds and ends — templates, videos, and more.",
+    description: "Templates, videos, and more.",
     color: "#90d4d0",
   },
   {
