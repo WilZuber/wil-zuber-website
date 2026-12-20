@@ -2,6 +2,15 @@ import type { Route } from "./+types/art";
 import { useState, useEffect } from "react";
 import Navbar from "../components/navbar";
 
+import perspective from "../data/Perspective_in_the_Sand_Dunes.jpg";
+import me from "../data/me.png";
+import melabelle from "../data/melabelle.png";
+import aurora from "../data/aurora.png";
+import funk from "../data/funk.png";
+import goo from "../data/goo.png";
+import bobross from "../data/bobrossmspaint.png";
+import slowpoke from "../data/slona_pisa.png";
+
 export function meta({}: Route.MetaArgs) {
   return [
     { title: "Art | Wil Zuber" },
@@ -16,14 +25,56 @@ type Artwork = {
   description: string;
 };
 
-// Placeholder gallery. Swap these for real artwork later.
-const artworks: Artwork[] = Array.from({ length: 6 }, (_, i) => ({
-  id: `piece-${i + 1}`,
-  src: `https://picsum.photos/seed/art-${i + 1}/800/600`,
-  title: `Untitled #${i + 1}`,
-  description:
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Placeholder description for this piece.",
-}));
+const artworks: Artwork[] = [
+  {
+    id: "perspective-in-the-sand-dunes",
+    src: perspective,
+    title: "Perspective in the Sand Dunes",
+    description: "Acrylic on canvas, 2025 — shown on display.",
+  },
+  {
+    id: "me",
+    src: me,
+    title: "Me",
+    description: "A self-portrait.",
+  },
+  {
+    id: "melabelle",
+    src: melabelle,
+    title: "Melabelle",
+    description: "A character from my writing and the song of the same name.",
+  },
+  {
+    id: "aurora",
+    src: aurora,
+    title: "Aurora, Legacy of Tempest",
+    description: "A custom trading-card design — the Lightning Runeblade Hero.",
+  },
+  {
+    id: "funk",
+    src: funk,
+    title: "Funk",
+    description: "A pastel portrait.",
+  },
+  {
+    id: "goo",
+    src: goo,
+    title: "Goo",
+    description: "A two-toned figure on candy stripes.",
+  },
+  {
+    id: "bob-ross-ms-paint",
+    src: bobross,
+    title: "Bob Ross (MS Paint)",
+    description: "A misty mountain landscape painted in MS Paint.",
+  },
+  {
+    id: "slowpoke",
+    src: slowpoke,
+    title: "Slowpoke",
+    description: "Fan art.",
+  },
+];
 
 export default function Art() {
   const [active, setActive] = useState<Artwork | null>(null);
@@ -94,7 +145,9 @@ export default function Art() {
               alt={active.title}
               className="max-h-[70vh] w-full object-contain bg-black"
             />
-            <p className="px-4 py-3 text-base sm:text-lg">{active.description}</p>
+            {active.description && (
+              <p className="px-4 py-3 text-base sm:text-lg">{active.description}</p>
+            )}
           </div>
         </div>
       )}

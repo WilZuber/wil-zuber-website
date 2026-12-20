@@ -3,11 +3,11 @@ import { NavLink } from "react-router";
 import { useState, useRef, useEffect } from "react";
 
 const workLinks = [
-  { to: "/articles", label: "Publications" },
   { to: "/art", label: "Art" },
   { to: "/writing", label: "Writing" },
   { to: "/music", label: "Music" },
   { to: "/games", label: "Games" },
+  { to: "/articles", label: "Publications" },
 ];
 
 export default function Navbar(props: { title: string }) {
