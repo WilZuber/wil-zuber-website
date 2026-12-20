@@ -106,7 +106,7 @@ export default function Art() {
     <div className="flex flex-col">
       <Navbar title="Art"></Navbar>
 
-      <main className="min-h-screen bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
+      <main className="min-h-screen px-6 py-8 sm:px-12 sm:py-10">
         <div className="mx-auto max-w-5xl">
           <h1 className="text-2xl sm:text-3xl font-bold mt-4">Art</h1>
           <p className="text-base sm:text-lg mt-1 text-nlpdim">Click any piece to view it larger.</p>

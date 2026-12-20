@@ -20,7 +20,7 @@ export default function StoryPage() {
     <div className="flex flex-col">
       <Navbar title={story?.title ?? "Story"}></Navbar>
 
-      <main className="min-h-screen bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
+      <main className="min-h-screen px-6 py-8 sm:px-12 sm:py-10">
         <article className="mx-auto max-w-3xl">
           <NavLink to="/writing" className="text-nlppurple hover:text-nlplight">
             ← Back to Writing

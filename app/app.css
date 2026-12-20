@@ -59,10 +59,39 @@ html.light {
   --color-nlppurpledim: #8881af;
 }
 
+/* Base colour lives on <html> only. <body> stays transparent so it does not
+   paint over the negative-z-index star layer. */
+html {
+  @apply bg-nlpgrey;
+  color-scheme: dark;
+}
+
 html,
 body {
-  @apply bg-nlpgrey;
   @apply text-nlplight;
   scroll-behavior: smooth;
-  color-scheme: dark;
+}
+
+/* Twinkling star backdrop */
+.star {
+  opacity: 0.55;
+  animation: twinkle 4s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.15;
+    transform: scale(0.8);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star {
+    animation: none;
+  }
 }

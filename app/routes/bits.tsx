@@ -36,7 +36,7 @@ export default function Bits() {
     <div className="flex flex-col">
       <Navbar title="Bits & Bobs"></Navbar>
 
-      <main className="min-h-screen bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
+      <main className="min-h-screen px-6 py-8 sm:px-12 sm:py-10">
         <div className="mx-auto max-w-3xl">
           <h1 className="text-2xl sm:text-3xl font-bold mt-4">Bits &amp; Bobs</h1>
           <p className="mt-1 text-base sm:text-lg text-nlpdim">

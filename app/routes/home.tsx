@@ -65,7 +65,7 @@ export default function Home() {
     <div className="flex flex-col">
       <Navbar title="Home"></Navbar>
 
-      <main className="min-h-screen bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
+      <main className="min-h-screen px-6 py-8 sm:px-12 sm:py-10">
         <div className="mx-auto max-w-5xl">
           <section className="mt-4 flex flex-col items-center gap-4 text-center sm:mt-10">
             <h1 className="text-3xl sm:text-5xl font-bold">Wil Zuber</h1>

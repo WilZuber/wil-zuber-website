@@ -16,11 +16,11 @@ export default function Home() {
 
       <Navbar title="About"></Navbar>
 
-      <div className="flex flex-row gap-5 bg-nlpgrey justify-center min-h-screen">
+      <div className="flex flex-row gap-5 justify-center min-h-screen">
 
         <div className="hidden md:block min-w-72 mt-8"></div>
 
-        <div className="flex flex-col md:flex-row items-center md:items-start bg-nlpgrey">
+        <div className="flex flex-col md:flex-row items-center md:items-start">
           <div className="shrink-0">
             <img
               className="w-60 h-60 min-w-60 m-6 md:ml-10 object-cover shrink-0"

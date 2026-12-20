@@ -30,7 +30,7 @@ export default function Book() {
     <div className="flex flex-col">
       <Navbar title={book.title}></Navbar>
 
-      <main className="min-h-screen bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
+      <main className="min-h-screen px-6 py-8 sm:px-12 sm:py-10">
         <div className="mx-auto max-w-6xl">
           <NavLink to="/writing" className="text-nlppurple hover:text-nlplight">
             ← Back to Writing
