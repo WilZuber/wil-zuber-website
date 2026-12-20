@@ -1,4 +1,4 @@
-import raw from "./abyss.txt?raw";
+import raw from "./ophias-choice.txt?raw";
 
 export type Chapter = {
   // Chapter number word as written ("One", "Two", ...).
@@ -76,7 +76,7 @@ function parse(text: string): Episode[] {
 }
 
 export const book = {
-  id: "abyss",
+  id: "ophias-choice",
   title: "Ophia's Choice",
   note: "An unfinished sci-fi novel, written for NaNoWriMo 2018.",
   episodes: parse(raw),
