@@ -43,7 +43,7 @@ export default function Music() {
 
       <main className="min-h-screen bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
         <div className="mx-auto max-w-3xl">
-          <h1 className="text-xl font-bold mt-4">Music</h1>
+          <h1 className="text-2xl sm:text-3xl font-bold mt-4">Music</h1>
 
           <ul className="mt-6 flex flex-col gap-6">
             {tracks.map((track) => (
@@ -51,8 +51,8 @@ export default function Music() {
                 key={track.id}
                 className="flex flex-col gap-3 rounded bg-nlpdarkgrey p-5"
               >
-                <h2 className="text-lg font-bold">{track.title}</h2>
-                <p className="text-md">{track.description}</p>
+                <h2 className="text-xl sm:text-2xl font-bold">{track.title}</h2>
+                <p className="text-base sm:text-lg">{track.description}</p>
                 <audio controls preload="none" className="w-full">
                   <source src={track.audioSrc} type="audio/mpeg" />
                   Your browser does not support the audio element.
@@ -61,7 +61,7 @@ export default function Music() {
                   href={track.soundcloudUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="w-fit text-nlppurple hover:text-nlplight"
+                  className="w-fit text-base sm:text-lg text-nlppurple hover:text-nlplight"
                 >
                   Listen on SoundCloud →
                 </a>

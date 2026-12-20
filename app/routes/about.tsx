@@ -29,11 +29,11 @@ export default function Home() {
             ></img>
           </div>
           <div className="flex flex-col gap-1.5 w-full max-w-116 bg-grey px-6 py-8 sm:px-12 sm:py-10 md:w-3xl">
-            <h1 id='person-first' className='text-xl font-bold mt-4'>
+            <h1 id='person-first' className='text-2xl sm:text-3xl font-bold mt-4'>
               <NavLink to="/" end className="hover:text-nlpdim">Wil Zuber</NavLink>
             </h1>
-            <p className='text-md'>Web author</p>
-            <p>Hobbyist Artist, Writer, and Musician. I love sci-fi and all things horror.</p>
+            <p className='text-base sm:text-lg'>Web author</p>
+            <p className='text-base sm:text-lg'>Hobbyist Artist, Writer, and Musician. I love sci-fi and all things horror.</p>
           </div>
         </div>
 

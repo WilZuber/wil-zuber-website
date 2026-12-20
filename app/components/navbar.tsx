@@ -35,11 +35,11 @@ export default function Navbar(props: { title: string }) {
   return (
     <header className="sticky top-0 z-50 w-full bg-nlpdarkgrey">
       <nav className="flex flex-row flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-3">
-        <h1 className="text-xl sm:text-2xl text-nlppurple">
+        <h1 className="text-2xl sm:text-3xl text-nlppurple">
           <NavLink to="/" end className="hover:text-nlplight">Wil Zuber</NavLink>
         </h1>
 
-        <div className="flex flex-row items-center gap-4 sm:gap-6 text-base sm:text-xl text-nlppurple">
+        <div className="flex flex-row items-center gap-4 sm:gap-6 text-lg sm:text-xl text-nlppurple">
           <div className="relative" ref={menuRef}>
             <button
               type="button"

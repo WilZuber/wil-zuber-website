@@ -23,8 +23,8 @@ export default function Home() {
         <div className="hidden md:block min-w-72 mt-8"></div>
 
         <div className="flex flex-col gap-1.5 w-full max-w-3xl bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
-          <h1 id='person-first' className='text-xl font-bold mt-4'><NavLink to="/" end className="hover:text-nlpdim">How to Contact Me</NavLink></h1>
-          <p className='text-md'>If you know my email already then you can contact me! Putting emails onto the internet lets web crawlers spam me.</p>
+          <h1 id='person-first' className='text-2xl sm:text-3xl font-bold mt-4'><NavLink to="/" end className="hover:text-nlpdim">How to Contact Me</NavLink></h1>
+          <p className='text-base sm:text-lg'>If you know my email already then you can contact me! Putting emails onto the internet lets web crawlers spam me.</p>
         </div>
 
         <div className="hidden md:block min-w-72"></div>

@@ -17,7 +17,7 @@ export default function Writing() {
 
       <main className="min-h-screen bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
         <div className="mx-auto max-w-3xl">
-          <h1 className="text-xl font-bold mt-4">Writing</h1>
+          <h1 className="text-2xl sm:text-3xl font-bold mt-4">Writing</h1>
 
           <ul className="mt-6 flex flex-col gap-6">
             {stories.map((story) => (
@@ -34,11 +34,11 @@ export default function Writing() {
                   />
                 )}
                 <div className="flex flex-col gap-1.5">
-                  <h2 className="text-lg font-bold">{story.title}</h2>
-                  <p className="text-md">{story.description}</p>
+                  <h2 className="text-xl sm:text-2xl font-bold">{story.title}</h2>
+                  <p className="text-base sm:text-lg">{story.description}</p>
                   <NavLink
                     to={`/writing/${story.id}`}
-                    className="mt-1 w-fit text-nlppurple hover:text-nlplight"
+                    className="mt-1 w-fit text-base sm:text-lg text-nlppurple hover:text-nlplight"
                   >
                     Read more →
                   </NavLink>

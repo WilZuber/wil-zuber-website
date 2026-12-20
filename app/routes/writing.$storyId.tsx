@@ -30,7 +30,7 @@ export default function StoryPage() {
             <p className="mt-6 text-md">Story not found.</p>
           ) : (
             <>
-              <h1 className="mt-4 text-2xl font-bold">{story.title}</h1>
+              <h1 className="mt-4 text-3xl sm:text-4xl font-bold">{story.title}</h1>
 
               {story.image && (
                 <img
@@ -42,7 +42,7 @@ export default function StoryPage() {
 
               <div className="mt-6 flex flex-col gap-4">
                 {story.body.map((paragraph, i) => (
-                  <p key={i} className="text-md leading-relaxed">
+                  <p key={i} className="text-base sm:text-lg leading-relaxed">
                     {paragraph}
                   </p>
                 ))}

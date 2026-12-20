@@ -43,8 +43,8 @@ export default function Art() {
 
       <main className="min-h-screen bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
         <div className="mx-auto max-w-5xl">
-          <h1 className="text-xl font-bold mt-4">Art</h1>
-          <p className="text-md mt-1 text-nlpdim">Click any piece to view it larger.</p>
+          <h1 className="text-2xl sm:text-3xl font-bold mt-4">Art</h1>
+          <p className="text-base sm:text-lg mt-1 text-nlpdim">Click any piece to view it larger.</p>
 
           <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {artworks.map((art) => (
@@ -79,7 +79,7 @@ export default function Art() {
             className="flex max-h-full w-full max-w-3xl flex-col overflow-hidden rounded bg-nlpdarkgrey"
           >
             <div className="flex items-center justify-between px-4 py-2">
-              <h2 className="text-lg font-bold">{active.title}</h2>
+              <h2 className="text-xl sm:text-2xl font-bold">{active.title}</h2>
               <button
                 type="button"
                 onClick={() => setActive(null)}
@@ -94,7 +94,7 @@ export default function Art() {
               alt={active.title}
               className="max-h-[70vh] w-full object-contain bg-black"
             />
-            <p className="px-4 py-3 text-md">{active.description}</p>
+            <p className="px-4 py-3 text-base sm:text-lg">{active.description}</p>
           </div>
         </div>
       )}

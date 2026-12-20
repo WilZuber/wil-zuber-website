@@ -39,7 +39,7 @@ export default function Games() {
 
       <main className="min-h-screen bg-nlpgrey px-6 py-8 sm:px-12 sm:py-10">
         <div className="mx-auto max-w-3xl">
-          <h1 className="text-xl font-bold mt-4">Games</h1>
+          <h1 className="text-2xl sm:text-3xl font-bold mt-4">Games</h1>
 
           <ul className="mt-6 flex flex-col gap-6">
             {games.map((game) => (
@@ -56,8 +56,8 @@ export default function Games() {
                   />
                 )}
                 <div className="flex flex-col gap-1.5">
-                  <h2 className="text-lg font-bold">{game.title}</h2>
-                  <p className="text-md">{game.description}</p>
+                  <h2 className="text-xl sm:text-2xl font-bold">{game.title}</h2>
+                  <p className="text-base sm:text-lg">{game.description}</p>
                 </div>
               </li>
             ))}
